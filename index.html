@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    
+    <!-- Primary Meta Tags -->
+    <title>Elecxo - Premium Electronics Store | Fast & Secure Shopping</title>
+    <meta name="title" content="Elecxo - Premium Electronics Store | Fast & Secure Shopping">
+    <meta name="description" content="Shop premium electronics, gadgets, and tech accessories at Elecxo. Fast delivery, secure payments, and excellent customer service. Experience our PWA with offline support.">
+    <meta name="keywords" content="electronics, gadgets, smartphones, laptops, gaming, tech accessories, online shopping, PWA">
+    <meta name="author" content="Elecxo">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Viewport and Mobile Optimization -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="Elecxo">
+    <meta name="format-detection" content="telephone=no">
+    
+    <!-- PWA Manifest will be injected by vite-plugin-pwa -->
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="/images/icons/icon-192x192.png">
+    <link rel="apple-touch-icon" href="/images/icons/icon-192x192.png">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://elecxo.com/">
+    <meta property="og:title" content="Elecxo - Premium Electronics Store">
+    <meta property="og:description" content="Shop premium electronics, gadgets, and tech accessories at Elecxo. Fast delivery, secure payments, and excellent customer service.">
+    <meta property="og:image" content="https://elecxo.com/images/og-image.jpg">
+    <meta property="og:site_name" content="Elecxo">
+    <meta property="og:locale" content="en_US">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://elecxo.com/">
+    <meta property="twitter:title" content="Elecxo - Premium Electronics Store">
+    <meta property="twitter:description" content="Shop premium electronics, gadgets, and tech accessories at Elecxo. Fast delivery, secure payments, and excellent customer service.">
+    <meta property="twitter:image" content="https://elecxo.com/images/twitter-card.jpg">
+    <meta property="twitter:creator" content="@elecxo">
+    <meta property="twitter:site" content="@elecxo">
+    
+    <!-- Microsoft -->
+    <meta name="msapplication-TileColor" content="#667eea">
+    <meta name="msapplication-config" content="/browserconfig.xml">
+    
+    <!-- Theme Colors -->
+    <meta name="theme-color" content="#667eea" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#2d3748" media="(prefers-color-scheme: dark)">
+    
+    <!-- Performance and Security -->
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https:; style-src 'self' 'unsafe-inline' https:; img-src 'self' data: https:; font-src 'self' https:; connect-src 'self' http://localhost:5000 https:;">
+    
+    <!-- Preconnect to External Domains -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://api.elecxo.com">
+    <link rel="preconnect" href="https://images.unsplash.com">
+    
+    <!-- DNS Prefetch -->
+    <link rel="dns-prefetch" href="//fonts.googleapis.com">
+    <link rel="dns-prefetch" href="//fonts.gstatic.com">
+    <link rel="dns-prefetch" href="//api.elecxo.com">
+    <link rel="dns-prefetch" href="//cdn.elecxo.com">
+    
+    <!-- Critical CSS (will be inlined by build process) -->
+    <style>
+      /* Critical loading styles */
+      .loading-fallback {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        min-height: 100vh;
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        background: #f8f9fa;
+      }
+      
+      .loading-spinner {
+        display: inline-block;
+        width: 40px;
+        height: 40px;
+        border: 4px solid #f3f3f3;
+        border-top: 4px solid #667eea;
+        border-radius: 50%;
+        animation: spin 1s linear infinite;
+        margin-bottom: 1rem;
+      }
+      
+      @keyframes spin {
+        0% { transform: rotate(0deg); }
+        100% { transform: rotate(360deg); }
+      }
+      
+      /* Prevent flash of unstyled content */
+      body {
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        margin: 0;
+        padding: 0;
+        background: #f8f9fa;
+      }
+      
+      #root {
+        min-height: 100vh;
+      }
+    </style>
+    
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "Elecxo",
+      "description": "Premium electronics and gadgets store with fast delivery and excellent customer service",
+      "url": "https://elecxo.com",
+      "logo": "https://elecxo.com/images/logo.png",
+      "sameAs": [
+        "https://www.facebook.com/elecxo",
+        "https://www.twitter.com/elecxo",
+        "https://www.instagram.com/elecxo"
+      ],
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://elecxo.com/search?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    }
+    </script>
+  </head>
+  <body>
+    <noscript>
+      <div style="text-align: center; padding: 2rem; font-family: Arial, sans-serif;">
+        <h1>JavaScript Required</h1>
+        <p>This application requires JavaScript to function properly. Please enable JavaScript in your browser settings.</p>
+      </div>
+    </noscript>
+    
+    <div id="root">
+      <!-- Loading fallback for initial render -->
+      <div class="loading-fallback">
+        <div class="loading-spinner"></div>
+        <p>Loading Elecxo...</p>
+      </div>
+    </div>
+    
+    <!-- Service Worker Management -->
+    <script>
+      // DISABLE Service Worker completely in development
+      if ('serviceWorker' in navigator && window.location.hostname === 'localhost') {
+        // Check if we already tried to unregister (prevent infinite reload)
+        const swUnregistered = sessionStorage.getItem('sw-unregistered');
+        
+        if (!swUnregistered) {
+          // Unregister all service workers
+          navigator.serviceWorker.getRegistrations().then(function(registrations) {
+            if (registrations.length > 0) {
+              console.log('Unregistering', registrations.length, 'service worker(s)...');
+              Promise.all(registrations.map(reg => reg.unregister()))
+                .then(() => {
+                  // Clear all caches
+                  if ('caches' in window) {
+                    caches.keys().then(names => {
+                      Promise.all(names.map(name => caches.delete(name)))
+                        .then(() => {
+                          console.log('All caches cleared');
+                          sessionStorage.setItem('sw-unregistered', 'true');
+                          // Reload once after cleanup
+                          window.location.reload(true);
+                        });
+                    });
+                  } else {
+                    sessionStorage.setItem('sw-unregistered', 'true');
+                    window.location.reload(true);
+                  }
+                });
+            } else {
+              sessionStorage.setItem('sw-unregistered', 'true');
+            }
+          });
+        }
+      }
+    </script>
+    
+    <script type="module">
+      // Performance monitoring (only after SW is cleared)
+      if ('PerformanceObserver' in window) {
+        // Monitor largest contentful paint
+        new PerformanceObserver((entryList) => {
+          for (const entry of entryList.getEntries()) {
+            if (entry.entryType === 'largest-contentful-paint') {
+              console.log('LCP:', entry.startTime);
+            }
+          }
+        }).observe({ entryTypes: ['largest-contentful-paint'] });
+      }
+    </script>
+    
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

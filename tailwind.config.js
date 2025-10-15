@@ -1,0 +1,381 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: [
+    "./index.html",
+    "./src/**/*.{js,ts,jsx,tsx}",
+  ],
+  theme: {
+    extend: {
+      colors: {
+        // Primary Navy/Deep Blue
+        primary: {
+          50: '#f0f4ff',
+          100: '#e0eaff',
+          200: '#c7d8ff',
+          300: '#a5bbff',
+          400: '#8195ff',
+          500: '#6366f1',
+          600: '#4f46e5',
+          700: '#4338ca',
+          800: '#3730a3',
+          900: '#312e81',
+          950: '#0A0E27',
+        },
+        // Electric Blue Accent
+        accent: {
+          50: '#f0f9ff',
+          100: '#e0f2fe',
+          200: '#bae6fd',
+          300: '#7dd3fc',
+          400: '#38bdf8',
+          500: '#0ea5e9',
+          600: '#0284c7',
+          700: '#0369a1',
+          800: '#075985',
+          900: '#0c4a6e',
+          DEFAULT: '#0D6EFD',
+        },
+        // Vibrant Orange/Coral for urgency
+        urgency: {
+          50: '#fff7ed',
+          100: '#ffedd5',
+          200: '#fed7aa',
+          300: '#fdba74',
+          400: '#fb923c',
+          500: '#f97316',
+          600: '#ea580c',
+          700: '#c2410c',
+          800: '#9a3412',
+          900: '#7c2d12',
+          DEFAULT: '#FF6B35',
+        },
+        // Status colors
+        success: {
+          50: '#f0fdf4',
+          100: '#dcfce7',
+          200: '#bbf7d0',
+          300: '#86efac',
+          400: '#4ade80',
+          500: '#22c55e',
+          600: '#16a34a',
+          700: '#15803d',
+          800: '#166534',
+          900: '#14532d',
+        },
+        warning: {
+          50: '#fffbeb',
+          100: '#fef3c7',
+          200: '#fde68a',
+          300: '#fcd34d',
+          400: '#fbbf24',
+          500: '#f59e0b',
+          600: '#d97706',
+          700: '#b45309',
+          800: '#92400e',
+          900: '#78350f',
+        },
+        danger: {
+          50: '#fef2f2',
+          100: '#fee2e2',
+          200: '#fecaca',
+          300: '#fca5a5',
+          400: '#f87171',
+          500: '#ef4444',
+          600: '#dc2626',
+          700: '#b91c1c',
+          800: '#991b1b',
+          900: '#7f1d1d',
+        },
+        // Sophisticated grays
+        gray: {
+          50: '#f8f9fa',
+          100: '#e9ecef',
+          200: '#dee2e6',
+          300: '#ced4da',
+          400: '#adb5bd',
+          500: '#6c757d',
+          600: '#495057',
+          700: '#343a40',
+          800: '#212529',
+          900: '#1A1D2E',
+          950: '#0A0E27',
+        },
+      },
+      fontFamily: {
+        sans: ['Inter', 'Manrope', 'Plus Jakarta Sans', 'system-ui', 'sans-serif'],
+        display: ['Plus Jakarta Sans', 'Inter', 'system-ui', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xl': ['4.5rem', { lineHeight: '1.1', letterSpacing: '-0.02em' }],
+        'display-lg': ['3.75rem', { lineHeight: '1.1', letterSpacing: '-0.02em' }],
+        'display-md': ['3rem', { lineHeight: '1.2', letterSpacing: '-0.02em' }],
+        'display-sm': ['2.25rem', { lineHeight: '1.3', letterSpacing: '-0.01em' }],
+        'heading-xl': ['2rem', { lineHeight: '1.3', letterSpacing: '-0.01em' }],
+        'heading-lg': ['1.75rem', { lineHeight: '1.4', letterSpacing: '-0.005em' }],
+        'heading-md': ['1.5rem', { lineHeight: '1.4' }],
+        'heading-sm': ['1.25rem', { lineHeight: '1.5' }],
+        'body-xl': ['1.125rem', { lineHeight: '1.6' }],
+        'body-lg': ['1rem', { lineHeight: '1.6' }],
+        'body-md': ['0.875rem', { lineHeight: '1.5' }],
+        'body-sm': ['0.75rem', { lineHeight: '1.5' }],
+      },
+      fontWeight: {
+        normal: '400',
+        medium: '500',
+        semibold: '600',
+        bold: '700',
+        extrabold: '800',
+      },
+      borderRadius: {
+        'card': '16px',
+        'button': '12px',
+        'input': '8px',
+        'badge': '6px',
+        'xl': '20px',
+        '2xl': '24px',
+      },
+      boxShadow: {
+        'card': '0 4px 20px rgba(0, 0, 0, 0.08)',
+        'card-hover': '0 8px 40px rgba(0, 0, 0, 0.12)',
+        'button': '0 2px 8px rgba(0, 0, 0, 0.1)',
+        'button-hover': '0 4px 16px rgba(0, 0, 0, 0.15)',
+        'inner-soft': 'inset 0 2px 4px rgba(0, 0, 0, 0.05)',
+        'glow': '0 0 20px rgba(99, 102, 241, 0.3)',
+      },
+      animation: {
+        'fade-in': 'fadeIn 0.3s ease-out',
+        'slide-up': 'slideUp 0.3s ease-out',
+        'slide-down': 'slideDown 0.3s ease-out',
+        'scale-in': 'scaleIn 0.2s ease-out',
+        'bounce-gentle': 'bounceGentle 0.6s ease-out',
+        'pulse-glow': 'pulseGlow 2s infinite',
+      },
+      keyframes: {
+        fadeIn: {
+          '0%': { opacity: '0' },
+          '100%': { opacity: '1' },
+        },
+        slideUp: {
+          '0%': { opacity: '0', transform: 'translateY(10px)' },
+          '100%': { opacity: '1', transform: 'translateY(0)' },
+        },
+        slideDown: {
+          '0%': { opacity: '0', transform: 'translateY(-10px)' },
+          '100%': { opacity: '1', transform: 'translateY(0)' },
+        },
+        scaleIn: {
+          '0%': { opacity: '0', transform: 'scale(0.95)' },
+          '100%': { opacity: '1', transform: 'scale(1)' },
+        },
+        bounceGentle: {
+          '0%, 100%': { transform: 'translateY(0)' },
+          '50%': { transform: 'translateY(-4px)' },
+        },
+        pulseGlow: {
+          '0%, 100%': { boxShadow: '0 0 20px rgba(99, 102, 241, 0.2)' },
+          '50%': { boxShadow: '0 0 30px rgba(99, 102, 241, 0.4)' },
+        },
+      },
+      spacing: {
+        '18': '4.5rem',
+        '88': '22rem',
+        '92': '23rem',
+        '96': '24rem',
+        '100': '25rem',
+        '104': '26rem',
+        '108': '27rem',
+        '112': '28rem',
+      },
+      maxWidth: {
+        '8xl': '88rem',
+        '9xl': '96rem',
+      },
+      zIndex: {
+        '60': '60',
+        '70': '70',
+        '80': '80',
+        '90': '90',
+        '100': '100',
+      },
+      backdropBlur: {
+        xs: '2px',
+      },
+      container: {
+        center: true,
+        padding: '1rem',
+        screens: {
+          sm: '640px',
+          md: '768px',
+          lg: '1024px',
+          xl: '1280px',
+          '2xl': '1400px',
+        },
+      },
+    },
+  },
+  plugins: [
+    function({ addUtilities }) {
+      addUtilities({
+        '.container-custom': {
+          maxWidth: '1400px',
+          marginLeft: 'auto',
+          marginRight: 'auto',
+          paddingLeft: '1.5rem',
+          paddingRight: '1.5rem',
+          '@screen sm': {
+            paddingLeft: '2rem',
+            paddingRight: '2rem',
+          },
+          '@screen lg': {
+            paddingLeft: '2.5rem',
+            paddingRight: '2.5rem',
+          },
+        },
+        '.btn': {
+          display: 'inline-flex',
+          alignItems: 'center',
+          justifyContent: 'center',
+          borderRadius: '12px',
+          fontWeight: '600',
+          textDecoration: 'none',
+          transition: 'all 0.2s ease-out',
+          cursor: 'pointer',
+          border: '2px solid transparent',
+          '&:disabled': {
+            opacity: '0.5',
+            cursor: 'not-allowed',
+          },
+        },
+        '.btn-primary': {
+          backgroundColor: '#6366f1',
+          color: 'white',
+          boxShadow: '0 2px 8px rgba(0, 0, 0, 0.1)',
+          '&:hover': {
+            backgroundColor: '#4f46e5',
+            transform: 'translateY(-1px)',
+            boxShadow: '0 4px 16px rgba(0, 0, 0, 0.15)',
+          },
+          '&:active': {
+            transform: 'translateY(0)',
+          },
+        },
+        '.btn-secondary': {
+          backgroundColor: 'white',
+          color: '#374151',
+          border: '2px solid #e5e7eb',
+          '&:hover': {
+            backgroundColor: '#f9fafb',
+            borderColor: '#d1d5db',
+          },
+        },
+        '.btn-accent': {
+          backgroundColor: '#0D6EFD',
+          color: 'white',
+          '&:hover': {
+            backgroundColor: '#0284c7',
+          },
+        },
+        '.btn-outline': {
+          backgroundColor: 'transparent',
+          border: '2px solid currentColor',
+          '&:hover': {
+            backgroundColor: 'currentColor',
+            color: 'white',
+          },
+        },
+        '.btn-sm': {
+          padding: '0.5rem 1rem',
+          fontSize: '0.875rem',
+          minHeight: '2.25rem',
+        },
+        '.btn-md': {
+          padding: '0.75rem 1.5rem',
+          fontSize: '1rem',
+          minHeight: '2.75rem',
+        },
+        '.btn-lg': {
+          padding: '1rem 2rem',
+          fontSize: '1.125rem',
+          minHeight: '3.5rem',
+        },
+        '.btn-xl': {
+          padding: '1.25rem 2.5rem',
+          fontSize: '1.25rem',
+          minHeight: '4rem',
+        },
+        '.card': {
+          backgroundColor: 'white',
+          borderRadius: '16px',
+          boxShadow: '0 4px 20px rgba(0, 0, 0, 0.08)',
+          border: '1px solid #f3f4f6',
+          transition: 'all 0.3s ease-out',
+        },
+        '.card-hover': {
+          '&:hover': {
+            transform: 'translateY(-2px)',
+            boxShadow: '0 8px 40px rgba(0, 0, 0, 0.12)',
+          },
+        },
+        '.input-field': {
+          width: '100%',
+          padding: '0.75rem 1rem',
+          borderRadius: '8px',
+          border: '2px solid #e5e7eb',
+          fontSize: '1rem',
+          transition: 'all 0.2s ease-out',
+          '&:focus': {
+            outline: 'none',
+            borderColor: '#6366f1',
+            boxShadow: '0 0 0 3px rgba(99, 102, 241, 0.1)',
+          },
+        },
+        '.badge': {
+          display: 'inline-flex',
+          alignItems: 'center',
+          padding: '0.25rem 0.75rem',
+          borderRadius: '6px',
+          fontSize: '0.75rem',
+          fontWeight: '600',
+        },
+        '.badge-primary': {
+          backgroundColor: '#eff6ff',
+          color: '#1d4ed8',
+        },
+        '.badge-success': {
+          backgroundColor: '#f0fdf4',
+          color: '#15803d',
+        },
+        '.badge-warning': {
+          backgroundColor: '#fffbeb',
+          color: '#d97706',
+        },
+        '.badge-danger': {
+          backgroundColor: '#fef2f2',
+          color: '#dc2626',
+        },
+        '.badge-urgency': {
+          backgroundColor: '#FF6B35',
+          color: 'white',
+          animation: 'pulse 2s infinite',
+        },
+        '.text-gradient': {
+          background: 'linear-gradient(135deg, #6366f1 0%, #0D6EFD 100%)',
+          '-webkit-background-clip': 'text',
+          'background-clip': 'text',
+          '-webkit-text-fill-color': 'transparent',
+        },
+        '.bg-gradient-primary': {
+          background: 'linear-gradient(135deg, #6366f1 0%, #4f46e5 100%)',
+        },
+        '.bg-gradient-accent': {
+          background: 'linear-gradient(135deg, #0D6EFD 0%, #38bdf8 100%)',
+        },
+        '.glassmorphism': {
+          background: 'rgba(255, 255, 255, 0.1)',
+          'backdrop-filter': 'blur(10px)',
+          border: '1px solid rgba(255, 255, 255, 0.2)',
+        },
+      });
+    },
+  ],
+}

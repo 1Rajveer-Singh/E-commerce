@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Offline - Elecxo</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #333;
+        }
+
+        .offline-container {
+            text-align: center;
+            padding: 2rem;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+            max-width: 500px;
+            width: 90%;
+        }
+
+        .offline-icon {
+            width: 120px;
+            height: 120px;
+            margin: 0 auto 2rem;
+            background: #f8f9fa;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 4rem;
+            color: #6c757d;
+        }
+
+        .offline-title {
+            font-size: 2rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            color: #2d3436;
+        }
+
+        .offline-message {
+            font-size: 1.1rem;
+            color: #636e72;
+            margin-bottom: 2rem;
+            line-height: 1.6;
+        }
+
+        .offline-actions {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            margin-bottom: 2rem;
+        }
+
+        .btn {
+            padding: 0.8rem 1.5rem;
+            border: none;
+            border-radius: 10px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(102, 126, 234, 0.3);
+        }
+
+        .btn-secondary {
+            background: #f8f9fa;
+            color: #495057;
+            border: 2px solid #dee2e6;
+        }
+
+        .btn-secondary:hover {
+            background: #e9ecef;
+            border-color: #ced4da;
+        }
+
+        .offline-features {
+            text-align: left;
+            background: #f8f9fa;
+            padding: 1.5rem;
+            border-radius: 10px;
+            margin-top: 2rem;
+        }
+
+        .offline-features h3 {
+            font-size: 1.2rem;
+            margin-bottom: 1rem;
+            color: #2d3436;
+        }
+
+        .feature-list {
+            list-style: none;
+        }
+
+        .feature-list li {
+            margin-bottom: 0.8rem;
+            padding-left: 1.5rem;
+            position: relative;
+            color: #636e72;
+        }
+
+        .feature-list li:before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: #00b894;
+            font-weight: bold;
+        }
+
+        .connection-status {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: #fff5f5;
+            color: #e74c3c;
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+        }
+
+        .status-dot {
+            width: 8px;
+            height: 8px;
+            background: #e74c3c;
+            border-radius: 50%;
+            animation: pulse 1.5s infinite;
+        }
+
+        @keyframes pulse {
+            0% { opacity: 1; }
+            50% { opacity: 0.5; }
+            100% { opacity: 1; }
+        }
+
+        .retry-info {
+            font-size: 0.9rem;
+            color: #74b9ff;
+            margin-top: 1rem;
+        }
+
+        @media (max-width: 480px) {
+            .offline-container {
+                padding: 1.5rem;
+                margin: 1rem;
+            }
+            
+            .offline-title {
+                font-size: 1.5rem;
+            }
+            
+            .offline-icon {
+                width: 80px;
+                height: 80px;
+                font-size: 3rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="offline-container">
+        <div class="offline-icon">
+            📡
+        </div>
+        
+        <div class="connection-status">
+            <div class="status-dot"></div>
+            You're offline
+        </div>
+        
+        <h1 class="offline-title">No Internet Connection</h1>
+        
+        <p class="offline-message">
+            It looks like you're not connected to the internet. Don't worry, some features are still available while you're offline!
+        </p>
+        
+        <div class="offline-actions">
+            <button class="btn btn-primary" onclick="window.location.reload()">
+                🔄 Try Again
+            </button>
+            
+            <a href="/" class="btn btn-secondary">
+                🏠 Go to Homepage
+            </a>
+        </div>
+        
+        <div class="offline-features">
+            <h3>Available Offline:</h3>
+            <ul class="feature-list">
+                <li>Browse previously visited pages</li>
+                <li>View cached product information</li>
+                <li>Access your shopping cart</li>
+                <li>View order history (cached)</li>
+                <li>Read product reviews</li>
+            </ul>
+        </div>
+        
+        <div class="retry-info">
+            This page will automatically retry when your connection is restored
+        </div>
+    </div>
+
+    <script>
+        // Auto-retry when connection is restored
+        let retryCount = 0;
+        const maxRetries = 5;
+        
+        function checkConnection() {
+            if (navigator.onLine && retryCount < maxRetries) {
+                retryCount++;
+                
+                // Test actual connectivity
+                fetch('/', { 
+                    method: 'HEAD',
+                    cache: 'no-cache'
+                })
+                .then(() => {
+                    // Connection restored, reload the page
+                    window.location.reload();
+                })
+                .catch(() => {
+                    // Still no connection, try again later
+                    setTimeout(checkConnection, 2000);
+                });
+            }
+        }
+        
+        // Listen for online event
+        window.addEventListener('online', () => {
+            setTimeout(checkConnection, 1000);
+        });
+        
+        // Initial check after a delay
+        setTimeout(checkConnection, 3000);
+        
+        // Update UI based on connection status
+        function updateConnectionStatus() {
+            const statusElement = document.querySelector('.connection-status');
+            const statusDot = document.querySelector('.status-dot');
+            
+            if (navigator.onLine) {
+                statusElement.innerHTML = '<div class="status-dot" style="background: #00b894; animation: none;"></div> Checking connection...';
+                statusElement.style.background = '#f0fff4';
+                statusElement.style.color = '#00b894';
+            } else {
+                statusElement.innerHTML = '<div class="status-dot"></div> You\'re offline';
+                statusElement.style.background = '#fff5f5';
+                statusElement.style.color = '#e74c3c';
+            }
+        }
+        
+        // Update status on connection change
+        window.addEventListener('online', updateConnectionStatus);
+        window.addEventListener('offline', updateConnectionStatus);
+        
+        // Keyboard shortcuts
+        document.addEventListener('keydown', (e) => {
+            // Press R to retry
+            if (e.key === 'r' || e.key === 'R') {
+                if (e.ctrlKey || e.metaKey) return; // Don't interfere with Ctrl+R
+                window.location.reload();
+            }
+            
+            // Press H to go home
+            if (e.key === 'h' || e.key === 'H') {
+                window.location.href = '/';
+            }
+        });
+        
+        // Show keyboard shortcuts hint
+        let shortcutHintShown = false;
+        setTimeout(() => {
+            if (!shortcutHintShown) {
+                const retryInfo = document.querySelector('.retry-info');
+                retryInfo.innerHTML += '<br><small>💡 Press R to retry or H to go home</small>';
+                shortcutHintShown = true;
+            }
+        }, 5000);
+    </script>
+</body>
+</html>
